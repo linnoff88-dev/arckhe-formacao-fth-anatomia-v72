@@ -1,7 +1,7 @@
 {
   "id": "formacao-fth-anatomia-v72",
   "lang": "es",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-fth-anatomia-v72/
   "nome": "FTH 0 · El cuerpo del humanoide",
   "sub": "Del actuador al modelo de simulación",
   "volta": {
@@ -15,7 +15,7 @@
     "link": "Abrir el MuJoCo Menagerie",
     "href": "https://github.com/google-deepmind/mujoco_menagerie"
   },
-  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · FTH — Formación Tecnológica en Humanoides, curso 0 de 5 · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://github.com/linnoff88-dev/formacao-fth-anatomia-v72\">kit del curso en GitHub</a>",
+  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · FTH — Formación Tecnológica en Humanoides, curso 0 de 5 · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-formacao-fth-anatomia-v72\">kit del curso en GitHub</a>",
   "videos": {},
   "inicio": {
     "kicker": "FTH — Formación Tecnológica en Humanoides · curso 0 de 5 · 8 clases",
@@ -24,7 +24,7 @@
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Ver el kit en GitHub",
-      "href": "https://github.com/linnoff88-dev/formacao-fth-anatomia-v72"
+      "href": "https://github.com/linnoff88-dev/arckhe-formacao-fth-anatomia-v72"
     },
     "capa_alt": "Robot humanoide industrial de pie en un laboratorio oscuro, sujeto a un pórtico de seguridad, con el título El cuerpo del humanoide.",
     "numeros": [
